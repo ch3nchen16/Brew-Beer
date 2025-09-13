@@ -1,0 +1,395 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+.logo{
+    width: 300px;
+    cursor: pointer;
+    position: absolute;
+    padding-left: 0%;
+    left: 0%;
+    top: 0%;
+    margin: 20px;
+}
+
+.top{
+    width: 100%;
+    height: 70vh;
+    background-image: url(images/beer\ background.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+li, a, button{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 500;
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+
+}
+.navbar {
+    display: flex; 
+    justify-content: flex-end;
+    align-items: center;
+    padding: 30px 10%;
+  }
+  
+.navbar li {
+    display: inline-block;
+    padding: 0 200px;
+   
+}
+
+.navbar li a {
+    margin: 0 20px;
+    transition: all 0.3s ease 0s;
+
+}
+
+
+
+.navbar li a:hover{
+    color: rgb(255, 217, 0);
+}
+
+button{
+    padding: 9px 25px;
+    background-color: rgb(252, 194, 5);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    font-size: 100%;
+}
+button:hover{
+    background-color: rgb(252, 194, 5);
+}
+
+.welcome{
+width: 100%;
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+text-align: center;
+color: white;
+}
+
+.welcome h1{
+    font-size: 300%;
+}
+.welcome p{
+    font-size: 150%;
+}
+
+.questions{
+    padding: 3em;
+}
+.questions h2{
+width: 100%;
+top: 70%;
+text-align: center;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 50px;
+padding-bottom: 2%;
+
+}
+
+.qs-boxes{
+    display: flex;
+    justify-content: space-between;
+    padding: 3em;
+}
+.qs-box1 {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(241, 211, 127);
+    padding: 5em 6px 5em 6px;
+    float: left;
+}
+
+.qs1{
+    font-size: 30px;
+    text-align: center;
+    color: black;
+}
+.ans1 {
+    border: 2px ;
+    float: left;
+    background-color: rgb(241, 211, 127);
+    padding: 3em 34px 1em 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.qs-box2 {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(241, 211, 127);
+    padding: 5em 0px 5em 0px;
+    float: right;
+}
+
+.qs2{
+    font-size: 30px;
+    text-align: center;
+    color: black;
+
+}
+.ans2 {
+    border: 2px ;
+    float: left;
+    background-color: rgb(241, 211, 127);
+    padding: 4em 34px 1em 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.qs-box3 {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(241, 211, 127);
+    padding: 5em 80px 5em 80px;
+    float: right;
+}
+
+.qs3{
+    font-size: 30px;
+    text-align: center;
+    color: black;
+
+}
+.ans3 {
+    border: 2px ;
+    float: left;
+    background-color: rgb(241, 211, 127);
+    padding: 3em 34px 1em 30px;
+    font-size: 20px;
+    text-align: center;
+}
+.contact-qs{
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    margin: -55px 0;
+    
+}
+
+.contact-button{
+  display: block;
+  margin: 70px auto;
+  width: 200px;
+  text-align: center;
+  
+}
+
+
+
+.top-about{
+    width: 100%;
+    height: 70vh;
+    background-image: url(images/about-us.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.about-pg h1{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    color: white;
+    transform: translateY(-120%);
+    font-size: 600%;
+}
+
+    
+.our-story{
+    display: flex;
+    flex-direction: column;
+    padding: 0em 20px 0em 5px;
+    float: left;
+    
+    
+}
+
+.our-story h2 {
+text-align: center;
+margin-top: 120px;
+font-size: 8vh;
+}
+
+.story {
+  float: left;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  margin-top: 100px;
+  margin-left: 55px;
+}
+
+.story-about{
+    float: left;
+    font-size: 26px;
+    padding: 2em 0px 2em 25px;
+    text-align: center;
+    letter-spacing: 1px;
+   
+}
+
+.expert1{
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: 18px;
+}
+
+.experts-heading h2 {
+    text-align: center;
+    padding: 1em 0 1.5em 0;
+    font-size: 50px;
+    
+}
+
+.name1 {
+    font-size: 30px;
+    padding: 4em 0px 0em 145px;
+    margin-top: -100px;
+}
+
+.story1{
+    font-size: 20px;
+    max-width: 40ch;
+    margin: 15px auto;
+
+}
+
+.expert-box1 {
+    height: 700px;
+    width: 460px;
+    border: 2px solid rgb(253, 186, 2);
+    background-color: rgb(241, 211, 127);
+    margin-top: 140px;
+    margin-left: 28px
+}
+
+.expert2{
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: -1px;
+    float: left;
+}
+
+
+.name2 {
+    font-size: 30px;
+    padding: 4em 75px 0em 100px;
+    margin-top: -100px;
+}
+
+.story2{
+    font-size: 20px;
+    max-width: 40ch;
+    margin-top: 475px
+}
+
+.expert-box2 {
+    height: 700px;
+    width: 460px;
+    border: 2px solid rgb(253, 186, 2);
+    background-color: rgb(241, 211, 127);
+    padding: 20px;
+    margin-top: -630px;
+    margin-left: 533px;
+}
+
+.expert3{
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: -1px;
+    float: left;
+}
+
+
+.name3 {
+    font-size: 30px;
+    padding: 4em 75px 0em 100px;
+    margin-top: -100px;
+}
+
+.story3{
+    font-size: 20px;
+    max-width: 40ch;
+    margin-top: 475px
+
+}
+
+.expert-box3 {
+    height: 700px;
+    width: 460px;
+    border: 2px solid rgb(253, 186, 2);
+    background-color: rgb(241, 211, 127);
+    padding: 20px;
+    margin-top: -450px;
+    margin-left: 600px;
+}
+
+.colour{
+    background-color: rgb(241, 211, 127);
+    
+    display: flex;
+    flex-direction: row;
+    height: 600px;
+}
+
+.top-booking{
+    width: 100%;
+    height: 115vh;
+    background-image: url(images/background-booking.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.book-heading{
+    width: 100%;
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: white;
+    letter-spacing: 3px;
+}
+    
+.book-heading h1{
+    font-size: 300%;
+}
+.book-heading p{
+    font-size: 150%;
+}
+
+.age-note{
+    font-weight: bold;
+    font-size: 150%;
+    
+}
+
+@media(max-width:1000px){
+    .content{
+        width:45px
+    }
+}
+
+@media(max-width:750px){
+    .content{
+        width:100%
+    }
+}

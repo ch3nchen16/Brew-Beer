@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Beer brewing, deliver beer, beer, non-label beer, beer session" />
+    <title>Brew Beer Company</title>
+    <link rel="stylesheet" href="form.css" />
+    <script src="./index.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Book a Session</h1>
+
+      <form id="booking">
+        <div class="book-form">
+          <div class="personal">
+            <span class="title">Personal Details</span>
+
+            <div class="control">
+              <div class="input-control">
+                <label class="full-name">Full Name</label>
+                <input
+                  id="firstname"
+                  class="firstname"
+                  type="text"
+                  placeholder="Enter your firstname"
+                  required
+                />
+                <input
+                  id="surname"
+                  class="surname"
+                  type="text"
+                  placeholder="Enter your surname"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="dob">Date of Birth</label>
+                <input
+                  id="dob"
+                  type="date"
+                  placeholder="Enter date of birth"
+                  max="2005-04-14"
+                  required
+                />
+              </div>
+
+              <p class="note">
+                Please note that we will be checking for government<br />
+                identification at the session
+              </p>
+
+              <div class="input-control">
+                <label class="peoplenum">No. of People</label>
+                <input
+                  id="people"
+                  class="people"
+                  type="number"
+                  max="10"
+                  min="1"
+                  step="1"
+                  placeholder="Enter the number of people"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label for="date">Booking date</label>
+
+                <input
+                  type="datetime-local"
+                  id="date"
+                  name="date"
+                  min="2023-04-14T10:00"
+                  max="T22:00"
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="email">Email</label>
+                <input
+                  id="email"
+                  class="emailin"
+                  type="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label for="phone">Phone number</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  placeholder="Enter phone number"
+                  required
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-form">
+          <div class="card">
+            <span class="title">Card Details</span>
+
+            <div class="control">
+              <div class="input-control">
+                <label class="cardnum">Card Number</label>
+                <input
+                  id="card"
+                  type="text"
+                  placeholder="1111-2222-3333-4444"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="expire">Expiration Date</label>
+                <input
+                  id="expire"
+                  class="expirein"
+                  type="text"
+                  placeholder="mm/yy ex. 09/28"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label>CVV</label>
+                <input id="cvv" type="text" placeholder="(3 digits)" required />
+              </div>
+
+              <button
+                id="book"
+                class="card-form"
+                onclick="message(); return false;"
+              >
+                <input class="buttondesign" type="submit" value="Book now" />
+              </button>
+              <div class="message">
+                <div class="success" id="success">
+                  Thank you for booking a session with us
+                </div>
+                <div class="fail" id="fail">You must fill all fields</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+      <a  href="index.html"
+          ><button>Back to homepage</button></a
+        >
+      </div>
+    </div>
+  </body>
+</html>

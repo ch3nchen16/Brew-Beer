@@ -1,0 +1,296 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #f5c645, #f8c315, #d89e00);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container{
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 15px;
+    padding: 30px;
+    background-color: rgb(48, 47, 47);
+    border-radius: 6px;
+    font-size: 20px;
+    
+}
+
+.container-con{
+    position: relative;
+    max-width: 900px;
+    width: 50%;
+    margin: 0 15px;
+    padding: 30px;
+    background-color: rgb(48, 47, 47);
+    border-radius: 6px;
+    font-size: 20px;
+}
+
+
+.card-form{
+    margin-top: 2%;
+}
+
+
+.container h1{
+    position: relative;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.container-con H1{
+    position: relative;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 50px;
+    text-align: center;
+}
+
+
+
+.container form{
+    position: relative;
+    min-height: 490px;
+    padding: 10px;
+    margin-top: 10px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+}
+
+.container-con form{
+    position: relative;
+    min-height: 490px;
+    padding: 10px;
+    margin-top: 10px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+}
+
+label{
+    font-size: 25px;
+}
+
+.container form .personal{
+    margin-top: 10px;
+}
+
+.personal .title{
+    font-size: 30px;
+    font-weight: 500;
+    margin: 6px 0 ;
+    color: black;
+    
+}
+
+.input-control{
+    display: flex;
+    flex-direction: column;
+}
+
+.input-control input{
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 18px;
+    padding: 0px 0px 2em 0px;
+    width: 45%;
+}
+.container-con .input-control input{
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 18px;
+    padding: 0px 0px 2em 0px;
+    width: 100%;
+}
+.container-con .input-control-desc input{
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 18px;
+    padding: 0px 0px 9em 0px;
+    width: 100%;
+    height: 200px;
+}
+
+
+.full-name{
+    margin-top: 2%;
+}
+
+ .surname{
+    margin-left: 50%;
+    margin-top: -7.5%;
+}
+
+.dob{
+    margin-top: 2%;
+}
+
+.peoplenum{
+    margin-left: 50%;
+    margin-top: -16%;
+}
+
+.people{
+    margin-left: 50%;
+}
+.note{
+    font-size: 16px;
+    
+
+}
+.email{
+    margin-left: 50%;
+    margin-top: -11.5%;
+}
+
+.emailin{
+    margin-left: 50%;
+}
+
+.cardnum{
+    margin-top: 2%;
+}
+
+.expire{
+    margin-left: 50%;
+    margin-top: -11.5%;
+}
+
+.expirein{
+    margin-left: 50%;
+}
+
+.container form button {
+    margin-top: 2%;
+    margin-left: 24% ;
+    padding: 12px 165px;
+    background-color: rgb(252, 194, 5);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    font-size: 100%;
+}
+.container form button:hover{
+    background-color: rgb(252, 194, 5);
+}
+
+.container-con form button {
+    margin-top: 2%;
+    margin-left: 16% ;
+    padding: 12px 165px;
+    background-color: rgb(252, 194, 5);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    font-size: 100%;
+}
+.containe-con form button:hover{
+    background-color: rgb(252, 194, 5);
+}
+
+.buttondesign{
+    background-color: rgb(252, 194, 5);
+    font-size: 100%;
+    border: none;
+    
+}
+
+
+.card .title{
+    font-size: 30px;
+    font-weight: 500;
+    color: black;
+    
+}
+
+.message{
+    width: 100%;
+    position: relative;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+.message-contact{
+    width: 100%;
+    position: relative;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.message .success{
+    font-size: 40px;
+    color: rgb(27, 175, 94);
+    position: absolute;
+    animation: buttons .3s linear;
+    display: none;
+}
+
+.message .fail{
+    font-size: 40px;
+    color: rgb(238, 71, 71);
+    position: absolute;
+    animation: buttons .3s linear;
+    display: none;
+}
+.message-contact .success{
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    animation: buttons .3s linear;
+    display: none;
+    text-align: center;
+}
+
+.message-contact .fail{
+    font-size: 40px;
+    color: rgb(238, 71, 71);
+    position: absolute;
+    animation: buttons .3s linear;
+    display: none;
+}
+
+button{
+    padding: 9px 25px;
+    background-color: rgb(252, 194, 5);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    font-size: 100%;
+}
+button:hover{
+    background-color: rgb(252, 194, 5);
+}
+
+@media(max-width:1000px){
+    .content{
+        width:45px
+    }
+}
+
+@media(max-width:750px){
+    .content{
+        width:100%
+    }
+}

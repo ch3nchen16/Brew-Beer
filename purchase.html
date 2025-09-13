@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Beer brewing, deliver beer, beer, non-label beer" />
+    <title>Brew Beer Company</title>
+    <link rel="stylesheet" href="purchase.css" />
+    <script src="./index.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Fill in to purchase</h1>
+
+      <form id="booking">
+        <div class="book-form">
+          <div class="personal">
+            <span class="title">Personal Details</span>
+
+            <div class="control">
+              <div class="input-control">
+                <label class="full-name">Full Name</label>
+                <input
+                  id="firstname"
+                  class="firstname"
+                  type="text"
+                  placeholder="Enter your firstname"
+                  required
+                />
+                <input
+                  id="surname"
+                  class="surname"
+                  type="text"
+                  placeholder="Enter your surname"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="dob">Date of Birth</label>
+                <input
+                  id="dob"
+                  type="date"
+                  placeholder="Enter date of birth"
+                  max="2005-04-14"
+                  required
+                />
+              </div>
+
+              <p class="note">
+                Please note that we will be checking for government<br />
+                identification at the session
+              </p>
+
+              <div class="input-control">
+                <label class="peoplenum">Postal Code</label>
+                <input
+                  id="people"
+                  class="people"
+                  type="text"
+                  placeholder="Enter your eircode"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label for="date">Address</label>
+
+                <input
+                  type="text"
+                  id="date"
+                  name="date"
+                  placeholder="Enter your address"
+                  
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="email">Email</label>
+                <input
+                  id="email"
+                  class="emailin"
+                  type="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label for="phone">Phone number</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  placeholder="Enter phone number"
+                  required
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-form">
+          <div class="card">
+            <span class="title">Card Details</span>
+
+            <div class="control">
+              <div class="input-control">
+                <label class="cardnum">Card Number</label>
+                <input
+                  id="card"
+                  type="text"
+                  placeholder="1111-2222-3333-4444"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label class="expire">Expiration Date</label>
+                <input
+                  id="expire"
+                  class="expirein"
+                  type="text"
+                  placeholder="mm/yy ex. 09/28"
+                  required
+                />
+              </div>
+
+              <div class="input-control">
+                <label>CVV</label>
+                <input id="cvv" type="text" placeholder="(3 digits)" required />
+              </div>
+
+              <button
+                id="book"
+                class="card-form"
+                onclick="message(); return false;"
+              >
+                <input class="buttondesign" type="submit" value="Buy Now" />
+              </button>
+              <div class="message">
+                <div class="success" id="success">
+                  Thank you for your purchase
+                </div>
+                <div class="fail" id="fail">You must fill all fields</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+      <a  href="index.html"
+          ><button>Back to homepage</button></a
+        >
+      </div>
+    </div>
+  </body>
+</html>
